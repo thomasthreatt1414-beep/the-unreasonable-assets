@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Repository write-access and remote distribution verification",
+  "asset": "Unreasonable_Diagnostic_Pack.json",
+  "packId": "unreasonable.diagnostic.scout.v1",
+  "pngSha256": "2f700377a63142abd4c84f5ef4dd681061178d000c2b9b29111c58dbf4015a08"
+}
