@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "packId": "unreasonable.diagnostic.scout.v1",
+  "displayName": "Scout \u2014 external asset diagnostic",
+  "target": "scout_mote",
+  "atlas": {
+    "mimeType": "image/png",
+    "width": 512,
+    "height": 256,
+    "sha256": "2f700377a63142abd4c84f5ef4dd681061178d000c2b9b29111c58dbf4015a08",
+    "base64": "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"
+  },
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 128,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 256,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 0,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 128,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 256,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    },
+    {
+      "x": 384,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "anchorX": 64,
+      "anchorY": 111
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1
+      ],
+      "durationsMs": [
+        400,
+        400
+      ],
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "durationsMs": [
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true
+    }
+  },
+  "facing": "right",
+  "referenceHeightPx": 76,
+  "notes": "Diagnostic artwork only. Frames 6 and 7 reserved for frame preview, not mapped to combat. Use packaged assets for unprovided states."
+}
