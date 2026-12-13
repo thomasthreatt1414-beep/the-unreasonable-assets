@@ -1,0 +1,92 @@
+{
+  "version": "0.6.6a-motion-candidates.1",
+  "scope": "isolated_roster_benchmark",
+  "baseManifestUrl": "https://cdn.jsdelivr.net/gh/thomasthreatt1414-beep/the-unreasonable-assets@07b695e9e4d49d06673eacd03aecb5377125e6ca/roster/v0.6.5/manifest.json",
+  "overrides": [
+    {
+      "id": "bloomcaller",
+      "packId": "unreasonable.roster.bloomcaller.motion_candidate.v1",
+      "path": "roster/v0.6.6a/bloomcaller_move.json",
+      "commit": "2572bf22a26d3a706cbf484a5209177b38d1438e",
+      "url": "https://cdn.jsdelivr.net/gh/thomasthreatt1414-beep/the-unreasonable-assets@2572bf22a26d3a706cbf484a5209177b38d1438e/roster/v0.6.6a/bloomcaller_move.json",
+      "schemaVersion": 1,
+      "atlasWidth": 640,
+      "atlasHeight": 320,
+      "frameCount": 7,
+      "referenceHeightPx": 114,
+      "facing": "right",
+      "jsonBytes": 254868,
+      "pngBytes": 190333,
+      "pngSha256": "4eda5d8554917ddd3ee55f3c5483cdd64331fd2e145daf55397062a7d645f4ec",
+      "definedClips": [
+        "move"
+      ],
+      "status": "unapproved_movement_candidate",
+      "basePackPolicy": "all other states and portraits use original v0.6.5 registry"
+    },
+    {
+      "id": "moss_archivist",
+      "packId": "unreasonable.roster.moss_archivist.motion_candidate.v1",
+      "path": "roster/v0.6.6a/moss_archivist_move.json",
+      "commit": "32d5814e50cabd76f65ce2a155ddc3f975a511e0",
+      "url": "https://cdn.jsdelivr.net/gh/thomasthreatt1414-beep/the-unreasonable-assets@32d5814e50cabd76f65ce2a155ddc3f975a511e0/roster/v0.6.6a/moss_archivist_move.json",
+      "schemaVersion": 1,
+      "atlasWidth": 640,
+      "atlasHeight": 320,
+      "frameCount": 8,
+      "referenceHeightPx": 133,
+      "facing": "right",
+      "jsonBytes": 398771,
+      "pngBytes": 298239,
+      "pngSha256": "5a53cf167ed8d711302f5862b704da4bdeffa8e24cf344c233a23739e6c2f9f3",
+      "definedClips": [
+        "move"
+      ],
+      "status": "unapproved_movement_candidate",
+      "basePackPolicy": "all other states and portraits use original v0.6.5 registry"
+    },
+    {
+      "id": "bark_bulwark",
+      "packId": "unreasonable.roster.bark_bulwark.motion_candidate.v1",
+      "path": "roster/v0.6.6a/bark_bulwark_move.json",
+      "commit": "28b985206ccf2e24eb8781edd7d89e78b073c88d",
+      "url": "https://cdn.jsdelivr.net/gh/thomasthreatt1414-beep/the-unreasonable-assets@28b985206ccf2e24eb8781edd7d89e78b073c88d/roster/v0.6.6a/bark_bulwark_move.json",
+      "schemaVersion": 1,
+      "atlasWidth": 640,
+      "atlasHeight": 320,
+      "frameCount": 8,
+      "referenceHeightPx": 113,
+      "facing": "right",
+      "jsonBytes": 324093,
+      "pngBytes": 242232,
+      "pngSha256": "e285f2cfa87439e1420cdb657c4f0126176637e7ba7e455e3cf050bd6ac3e037",
+      "definedClips": [
+        "move"
+      ],
+      "status": "unapproved_movement_candidate",
+      "basePackPolicy": "all other states and portraits use original v0.6.5 registry"
+    },
+    {
+      "id": "ragfox_raider",
+      "packId": "unreasonable.roster.ragfox_raider.motion_candidate.v1",
+      "path": "roster/v0.6.6a/ragfox_raider_move.json",
+      "commit": "cf725f46d432b7fa6e24002d0ec53c191c69ad9a",
+      "url": "https://cdn.jsdelivr.net/gh/thomasthreatt1414-beep/the-unreasonable-assets@cf725f46d432b7fa6e24002d0ec53c191c69ad9a/roster/v0.6.6a/ragfox_raider_move.json",
+      "schemaVersion": 1,
+      "atlasWidth": 640,
+      "atlasHeight": 320,
+      "frameCount": 8,
+      "referenceHeightPx": 93,
+      "facing": "left",
+      "jsonBytes": 197146,
+      "pngBytes": 147025,
+      "pngSha256": "ce248149c9a1b60c8c89c9fc389a677b3639c3505e2d131ccebbaf403365dc0c",
+      "definedClips": [
+        "move"
+      ],
+      "status": "unapproved_movement_candidate",
+      "basePackPolicy": "all other states and portraits use original v0.6.5 registry"
+    }
+  ],
+  "notes": "Move-only comparison candidates. No changes to Scout, idle, attacks, recovery, reaction fallback or gameplay. Bloomcaller has 7 poses; other candidates have 8 each. Bark Bulwark's facial appearance varies from v0.6.5. No Android visual approval yet. Retain original roster for rollback."
+}
